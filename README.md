@@ -479,4 +479,4 @@ python ave_tree.py --dataset pathmnist --mode analyze_fidelity \
 
 ## لایسنس
 
-MIT
+IEEE
